@@ -1,3 +1,7 @@
 vim.lsp.enable('clangd')
 vim.lsp.enable('pyright')
-vim.lsp.enable('rust-analyzer')
+vim.lsp.enable('rust_analyzer')
+vim.lsp.enable('arduino-language-server')
+vim.lsp.enable('texlab')
+vim.lsp.enable('verible')
+vim.lsp.enable('matlab-language-server')

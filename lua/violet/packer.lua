@@ -52,4 +52,12 @@ return require('packer').startup(function(use)
         run = "make install_jsregexp"
     })
 
+    use {
+        "windwp/nvim-autopairs",
+        event = "InsertEnter",
+        config = function()
+            require("nvim-autopairs").setup {}
+        end
+    }
+
 end)
